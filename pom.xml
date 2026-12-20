@@ -54,7 +54,7 @@
         <palantir.version>2.102.0</palantir.version>
         <jacoco.version>0.8.16</jacoco.version>
         <javafx.plugin.version>0.0.8</javafx.plugin.version>
-        <jpackage.plugin.version>1.8.0</jpackage.plugin.version>
+        <jpackage.plugin.version>1.9.0</jpackage.plugin.version>
 
         <!-- Prism pipeline per OS (the os-* profiles); this default covers profile-less builds. -->
         <prism.pipeline>es2,sw</prism.pipeline>
